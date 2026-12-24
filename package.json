@@ -1,0 +1,1 @@
+{"name":"byte-golf-sort-tsv","version":"1.0.0","description":"Sort TSV rows by column two","main":"sort.js","engines":{"node":"22"},"license":"MIT"}
